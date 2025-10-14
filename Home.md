@@ -2,7 +2,7 @@
 
 [[Architecture de Kubernetes|Architecture de Kubernetes]]
 
-
+[[Exercices – Comprendre l’architecture Kubernetes|Exercices – Comprendre l’architecture Kubernetes]]
 
 # Annexes
 
