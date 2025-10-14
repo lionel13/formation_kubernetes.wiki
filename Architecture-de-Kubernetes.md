@@ -93,21 +93,7 @@ Les worker nodes exécutent les applications (pods) et communiquent avec le Cont
 
 ---
 
-# 5️⃣ Schéma simplifié
-[Utilisateur/CLI] --> [API Server] --> [Scheduler] --> [Controller Manager] --> [Etcd]
-
-Worker Node:
-+-----------------------+
-| Kubelet               |
-| Kube-proxy            |
-| Container Runtime     |
-| Pod -> Conteneurs     |
-+-----------------------+
-
-
----
-
-# 6️⃣ Résumé
+# 5️⃣ Résumé
 - Kubernetes = orchestration + abstraction des conteneurs.
 - **Control Plane** = cerveau du cluster.
 - **Worker Nodes** = exécutent les applications.
