@@ -8,6 +8,8 @@
 
 [[Solution Exercices – Comprendre l’architecture Kubernetes|Solution Exercices – Comprendre l’architecture Kubernetes]]
 
+[[Quiz – Kubernetes Architecture & CLI|Quiz – Kubernetes Architecture & CLI]]
+
 
 # Annexes
 
