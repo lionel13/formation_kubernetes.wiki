@@ -1,4 +1,4 @@
-[[Accueil|Accueil]]
+[[Accueil|Home]]
 
 # Partie 1 : Généralités
 
