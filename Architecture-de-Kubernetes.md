@@ -1,6 +1,4 @@
-# Architecture de Kubernetes
-
-## 1️⃣ Introduction
+# 1️⃣ Introduction
 Kubernetes est un **système open-source d’orchestration de conteneurs**. Il permet de déployer, gérer et mettre à l’échelle des applications conteneurisées de manière automatique et fiable.  
 
 **Objectifs principaux :**
@@ -10,7 +8,7 @@ Kubernetes est un **système open-source d’orchestration de conteneurs**. Il p
 
 ---
 
-## 2️⃣ Architecture générale
+# 2️⃣ Architecture générale
 
 Kubernetes fonctionne sur le principe d’un **cluster**, qui est composé de deux types principaux de nœuds :  
 
@@ -37,7 +35,7 @@ Le Control Plane orchestre le cluster. Il est responsable de la gestion de l’�
 
 ---
 
-### 2.2 Worker Nodes (nœuds de travail)
+## 2.2 Worker Nodes (nœuds de travail)
 Les worker nodes exécutent les applications (pods) et communiquent avec le Control Plane.  
 
 **Composants principaux :**
@@ -54,19 +52,19 @@ Les worker nodes exécutent les applications (pods) et communiquent avec le Cont
 
 ---
 
-## 3️⃣ Concepts clés
+# 3️⃣ Concepts clés
 
-### 3.1 Pods
+## 3.1 Pods
 - Un **pod** est la plus petite unité déployable de Kubernetes.  
 - Contient un ou plusieurs conteneurs partageant **le même réseau et stockage**.  
 - Les conteneurs d’un pod peuvent communiquer entre eux via `localhost`.  
 
-### 3.2 Deployments
+## 3.2 Deployments
 - Permettent de **gérer le cycle de vie des pods**.  
 - Garantissent qu’un certain nombre de replicas sont toujours actifs.  
 - Supportent le **rolling update** et le **rollback**.  
 
-### 3.3 Services
+## 3.3 Services
 - Permettent d’exposer les pods pour qu’ils puissent communiquer.  
 - Types principaux :
   - **ClusterIP** : accès interne au cluster.
@@ -74,18 +72,18 @@ Les worker nodes exécutent les applications (pods) et communiquent avec le Cont
   - **LoadBalancer** : accès externe via un load balancer (souvent cloud).
   - **Ingress** : routage HTTP(S) avec règles avancées.  
 
-### 3.4 ConfigMaps et Secrets
+## 3.4 ConfigMaps et Secrets
 - **ConfigMap** : stocke la configuration non sensible.
 - **Secret** : stocke les informations sensibles (mots de passe, clés API).  
 - Injectables dans les pods via variables d’environnement ou fichiers montés.
 
-### 3.5 Namespaces
+## 3.5 Namespaces
 - Permettent d’isoler des ressources dans un cluster.  
 - Utile pour séparer **environnements**, **équipes**, ou **applications**.  
 
 ---
 
-## 4️⃣ Fonctionnement global
+# 4️⃣ Fonctionnement global
 1. L’utilisateur soumet une configuration via `kubectl apply -f deployment.yaml`.
 2. L’**API Server** reçoit la demande et la stocke dans **etcd**.
 3. Le **Scheduler** décide sur quel nœud placer les pods.
@@ -95,7 +93,7 @@ Les worker nodes exécutent les applications (pods) et communiquent avec le Cont
 
 ---
 
-## 5️⃣ Schéma simplifié
+# 5️⃣ Schéma simplifié
 [Utilisateur/CLI] --> [API Server] --> [Scheduler] --> [Controller Manager] --> [Etcd]
 
 Worker Node:
@@ -109,7 +107,7 @@ Worker Node:
 
 ---
 
-## 6️⃣ Résumé
+# 6️⃣ Résumé
 - Kubernetes = orchestration + abstraction des conteneurs.
 - **Control Plane** = cerveau du cluster.
 - **Worker Nodes** = exécutent les applications.
