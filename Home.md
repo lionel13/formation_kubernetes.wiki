@@ -4,6 +4,8 @@
 
 [[Exercices – Comprendre l’architecture Kubernetes|Exercices – Comprendre l’architecture Kubernetes]]
 
+[[Solution Exercices – Comprendre l’architecture Kubernetes|Solution Exercices – Comprendre l’architecture Kubernetes]]
+
 # Annexes
 
 [[Glossaire|Glossaire]]
