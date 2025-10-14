@@ -15,4 +15,4 @@
 
 [[Commandes Kubernetes (kubectl)|Commandes Kubernetes (kubectl)]]
 
-[[Pense‐bête Kubernetes CLI|Pense‐bete Kubernetes CLI]]
+[[ Mémento Kubernetes CLI| Mémento Kubernetes CLI]]
