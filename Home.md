@@ -16,6 +16,8 @@
 
 [[Les ReplicaSets|Les ReplicaSets]]
 
+[[Les Deployments|Les Deployments]]
+
 # Annexes
 
 [[Glossaire|Glossaire]]
