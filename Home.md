@@ -20,6 +20,8 @@
 
 [[Les Services|Les Services]]
 
+[[ConfigMaps et Secrets|ConfigMaps et Secrets]]
+
 # Annexes
 
 [[Glossaire|Glossaire]]
