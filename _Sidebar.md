@@ -30,6 +30,10 @@
 
 [[Quiz (Partie 2)|Quiz (Partie 2)]]
 
+# Partie 3 : StatefulSets, Volumes, Ingress et NetworkPolicies
+
+[[StatefulSets, Volumes, Ingress et NetworkPolicies|StatefulSets, Volumes, Ingress et NetworkPolicie]]
+
 # Annexes
 
 [[Glossaire|Glossaire]]
