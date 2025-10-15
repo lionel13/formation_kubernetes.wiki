@@ -26,6 +26,8 @@
 
 [[Les Namespaces|Les Namespaces]]
 
+[[Exercice pratique complet (Partie 2)|Exercice pratique complet (Partie 2)]]
+
 # Annexes
 
 [[Glossaire|Glossaire]]
