@@ -16,6 +16,8 @@
 
 [[Les Pods|Les Pods]]
 
+[[Les ReplicaSets|Les ReplicaSets]]
+
 # Annexes
 
 [[Glossaire|Glossaire]]
