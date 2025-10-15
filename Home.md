@@ -8,6 +8,8 @@
 
 [[Quiz – Kubernetes Architecture & CLI|Quiz – Kubernetes Architecture & CLI]]
 
+---
+
 # Partie 2 : Objets et ressources Kubernetes
 
 [[Objets et ressources Kubernetes|Objets et ressources Kubernetes]]
@@ -27,6 +29,14 @@
 [[Exercice pratique complet (Partie 2)|Exercice pratique complet (Partie 2)]]
 
 [[Quiz (Partie 2)|Quiz (Partie 2)]]
+
+---
+
+# Partie 3 : StatefulSets, Volumes, Ingress et NetworkPolicies
+
+[[StatefulSets, Volumes, Ingress et NetworkPolicies|StatefulSets, Volumes, Ingress et NetworkPolicie]]
+
+---
 
 # Annexes
 
