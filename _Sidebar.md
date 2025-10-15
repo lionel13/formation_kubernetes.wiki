@@ -10,6 +10,9 @@
 
 [[Quiz – Kubernetes Architecture & CLI|Quiz – Kubernetes Architecture & CLI]]
 
+# Partie 2 : Objets et ressources Kubernetes
+
+[[Objets et ressources Kubernetes|Objets et ressources Kubernetes]]
 
 # Annexes
 
