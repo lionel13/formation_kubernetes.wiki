@@ -22,6 +22,8 @@
 
 [[ConfigMaps et Secrets|ConfigMaps et Secrets]]
 
+[[Les Namespaces|Les Namespaces]]
+
 # Annexes
 
 [[Glossaire|Glossaire]]
