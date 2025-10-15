@@ -14,6 +14,8 @@
 
 [[Objets et ressources Kubernetes|Objets et ressources Kubernetes]]
 
+[[Les Pods|Les Pods]]
+
 # Annexes
 
 [[Glossaire|Glossaire]]
