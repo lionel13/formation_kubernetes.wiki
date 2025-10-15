@@ -22,6 +22,8 @@
 
 [[Les Services|Les Services]]
 
+[[Les Namespaces|Les Namespaces]]
+
 [[ConfigMaps et Secrets|ConfigMaps et Secrets]]
 
 # Annexes
