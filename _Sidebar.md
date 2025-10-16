@@ -38,6 +38,10 @@
 
 [[Gestion avancée du réseau, de la sécurité et de la supervision dans Kubernetes|Gestion avancée du réseau, de la sécurité et de la supervision dans Kubernetes]]
 
+# Partie 5 – Helm : Gestion avancée des applications Kubernetes (Niveau Expert)
+
+[[Helm|Helm]]
+
 # Annexes
 
 [[Glossaire|Glossaire]]
