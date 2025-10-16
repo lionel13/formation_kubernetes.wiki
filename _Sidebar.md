@@ -34,6 +34,10 @@
 
 [[StatefulSets, Volumes, Ingress et NetworkPolicies|StatefulSets, Volumes, Ingress et NetworkPolicie]]
 
+# Partie 4 : Gestion avancée du réseau, de la sécurité et de la supervision dans Kubernetes
+
+[[Gestion avancée du réseau, de la sécurité et de la supervision dans Kubernetes|Gestion avancée du réseau, de la sécurité et de la supervision dans Kubernetes]]
+
 # Annexes
 
 [[Glossaire|Glossaire]]
